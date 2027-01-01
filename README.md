@@ -1,3 +1,5 @@
+![Banner Ruang Selesai](assets/ruang-selesai-banner.png)
+
 # Ruang Selesai
 
 > **Belajar seperlunya, tuntaskan sampai jadi karya.**

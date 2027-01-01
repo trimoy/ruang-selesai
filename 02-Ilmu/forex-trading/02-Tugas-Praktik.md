@@ -31,7 +31,7 @@
 ---
 
 ## Daftar Cek Eksekusi Harian
-- [ ] **Modul 1:** Ringkasan spot OTC + peta sesi WIB + bedah 3 pair (`Major/Minor/Exotic`)
+- [ ] **Modul 1:** Ringkasan spot OTC + peta sesi WIB + bedah 3 pair (`Major/Minor/Exotic`) · [Catatan Pendamping Modul 1](materi/modul-1-struktur-pasar.md)
 - [ ] **Modul 2:** Glosarium mini + 5 soal hitungan pip/lot/margin + 4 skenario pending order
 - [ ] **Modul 3:** Log 2 berita berdampak tinggi + 3 screenshot chart (tren & S/R) + catatan batas MA
 - [ ] **Modul 4:** Tabel asimetri drawdown + 3 hitungan position sizing (1%) + simulasi expectancy 10 trade
