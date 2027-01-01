@@ -1,0 +1,43 @@
+# Arsip Catatan Detail & Evaluasi Dua Arah — [Nama Ilmu] (Lv. X)
+
+> Isi dokumen ini **setelah** seluruh ujian selesai dikerjakan dan **Jeda Sejenak** dilalui.
+
+## 1. Identitas & Penetapan Ilmu (Tahap 1)
+- **Topik Mentah Awal:** ...
+- **Nama Resmi Global:** ...
+- **Nama Asli & Bahasa:** ...
+- **Terjemahan Indonesia:** ...
+- **Kalibrasi Cakupan:** *(yang masuk vs. diparkir ke level lanjutan)*
+- **Jalur / Akses / Mode Siklus:** ...
+- **Rentang Waktu Siklus:** `YYYY-MM-DD` → `YYYY-MM-DD`
+
+## 2. Rekam Silabus & Batas 'Cukup' (Tahap 2)
+- **Struktur Modul Final:** ...
+- **Perubahan / Pemangkasan Tengah Jalan & Alasan:** ...
+
+## 3. Inventaris Bahan Aktual (Tahap 3)
+| Kode | Sumber | Status Pakai (`Dipakai` / `Kurang Cocok` / `Dilewati`) | Bagian Paling Membantu | Catatan |
+| :--- | :--- | :--- | :--- | :--- |
+| 1.1 | ... | ... | ... | ... |
+
+## 4. Log Tugas & Lab Praktik (Tahap 4)
+| Modul / Level | Alat / Lab | Estimasi vs. Aktual | Kendala (Konsep / Teknis) | Kepatuhan Batas 'Cukup' |
+| :--- | :--- | :--- | :--- | :--- |
+| ... | ... | ... | ... | ... |
+
+## 5. Rekam Ujian & Analisis Jawaban (Tahap 5 — Setelah Jeda Sejenak)
+- **Benchmark Ujian Acuan:** ...
+- **Skor Teori:** ...
+- **Skor / Rubrik Praktik:** ...
+- **Titik Salah / Ragu & Akar Penyebab:** *(konsep belum matang / salah baca soal / terburu-buru)*
+
+## 6. Intisari & Pelajaran Pribadi (*Lessons Learned*)
+- **Konsep Inti Jangka Panjang:** ...
+- **Gaya Belajar / Format Sumber Paling Efektif:** ...
+
+## 7. Evaluasi Bareng (Tahap 6 — Dua Arah)
+- **Sisi Penguasaan Materi:** *(solid vs. perlu polesan terarah)*
+- **Sisi Sistem & Alur Kerja:** *(cakupan, bahan, tugas, lab, keadilan soal)*
+- **Keputusan Akhir Siklus:** `Siap Rilis ke Tahap 7` | `Poles Ringkas Dulu` | `Turun Cakupan`
+- **Aturan Perbaikan untuk Siklus Berikutnya:** ...
+- **Langkah Berikutnya:** *(naik ke Lv. X+1 atau buka topik baru dari Daftar Parkir)*

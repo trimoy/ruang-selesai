@@ -1,0 +1,12 @@
+# Obsidian dynamic UI & workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/graph.json
+
+# OS & editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+desktop.ini

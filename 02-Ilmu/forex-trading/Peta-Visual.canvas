@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "fx-title",
+      "type": "text",
+      "text": "# Forex Trading Lv. 1\n*Retail Spot FX & Risk Management*\n- 100% Akun Demo · Ramah HP\n- 6 Modul · 23 Sub-topik (`1.1–6.3`)",
+      "x": 0,
+      "y": -260,
+      "width": 400,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "m1",
+      "type": "text",
+      "text": "## Modul 1\n**Struktur Pasar Valas**\n1.1 Spot/OTC & base-quote\n1.2 Pelaku & likuiditas\n1.3 Pair & ISO 4217\n1.4 Sesi, overlap & DST",
+      "x": -460,
+      "y": -40,
+      "width": 280,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "m2",
+      "type": "text",
+      "text": "## Modul 2\n**Mekanika & Kalkulasi**\n2.1 Bid, Ask, Spread\n2.2 Pip, lot, nilai pip\n2.3 Leverage, Margin, Swap\n2.4 Order, SL/TP, slippage/gap",
+      "x": -120,
+      "y": -40,
+      "width": 280,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "m3",
+      "type": "text",
+      "text": "## Modul 3\n**Penggerak Harga & Grafik**\n3.1 Kalender ekonomi\n3.2 Candlestick OHLC & TF\n3.3 Tren & S/R\n3.4 Batas indikator (MA)",
+      "x": 220,
+      "y": -40,
+      "width": 280,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "m4",
+      "type": "text",
+      "text": "## Modul 4 (Inti)\n**Manajemen Risiko**\n4.1 Risiko 0,5%–2%\n4.2 Position sizing\n4.3 R:R & expectancy\n4.4 Drawdown & korelasi",
+      "x": -460,
+      "y": 190,
+      "width": 280,
+      "height": 170,
+      "color": "1"
+    },
+    {
+      "id": "m5",
+      "type": "text",
+      "text": "## Modul 5\n**Simulasi & Jurnal**\n5.1 Pre-trade checklist\n5.2 Batas akun demo\n5.3 Jurnal transaksi\n5.4 Review berbasis proses",
+      "x": -120,
+      "y": 190,
+      "width": 280,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "m6",
+      "type": "text",
+      "text": "## Modul 6\n**Bias & Regulasi RI 2027**\n6.1 Bias psikologis pemula\n6.2 Mitos & martingale\n6.3 UU P2SK: BI (PUVA), OJK, Bappebti",
+      "x": 220,
+      "y": 190,
+      "width": 280,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "labs",
+      "type": "text",
+      "text": "## Lab Gratis (Ramah HP)\n- Myfxbook Calculators\n- BabyPips Lot Calculator\n- Investing.com / Forex Factory\n- TradingView Paper Trading\n- MT5 Mobile / WebTerminal\n- Google Sheets Jurnal Demo",
+      "x": -160,
+      "y": 430,
+      "width": 360,
+      "height": 180,
+      "color": "3"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "m1", "fromSide": "right", "toNode": "m2", "toSide": "left" },
+    { "id": "e2", "fromNode": "m2", "fromSide": "right", "toNode": "m3", "toSide": "left" },
+    { "id": "e3", "fromNode": "m3", "fromSide": "bottom", "toNode": "m4", "toSide": "top", "label": "Fondasi Risiko" },
+    { "id": "e4", "fromNode": "m4", "fromSide": "right", "toNode": "m5", "toSide": "left" },
+    { "id": "e5", "fromNode": "m5", "fromSide": "right", "toNode": "m6", "toSide": "left" },
+    { "id": "e6", "fromNode": "m5", "fromSide": "bottom", "toNode": "labs", "toSide": "top", "label": "Praktik Demo" },
+    { "id": "e7", "fromNode": "m2", "fromSide": "bottom", "toNode": "labs", "toSide": "top" }
+  ]
+}
