@@ -4,7 +4,7 @@
 
 > **Belajar seperlunya, tuntaskan sampai jadi karya.**
 
-Repositori privat ini adalah **Sumber Kebenaran Teks & Jejak Riwayat** untuk ekosistem belajar personal **Ruang Selesai** (Siklus Belajar & Berkarya 7 Tahap, skema YAML `v1.0`, prinsip anti-mandek).
+Repositori publik ini adalah **Sumber Kebenaran Teks & Jejak Riwayat** untuk ekosistem belajar personal **Ruang Selesai** (Siklus Belajar & Berkarya 7 Tahap, skema YAML `v1.0`, prinsip anti-mandek).
 
 ## Identitas Visual
 | Elemen | Nilai |

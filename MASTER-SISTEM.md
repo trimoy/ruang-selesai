@@ -2,7 +2,7 @@
 
 Dokumen induk ini adalah **Sumber Kebenaran Utama** untuk ekosistem belajar **Ruang Selesai**—mulai dari alur belajar 7 tahap, struktur **3 Ruang Gemini**, pembagian peran 3 lapis, susunan 6 alat, identitas visual Ruang Dashboard, protokol anti-mandek, hingga skema YAML `v1.0`.
 
-> *Catatan versi v1.2 (2027-01-01):* Memperbarui v1.1 dengan mengunci arsitektur **3 Ruang Gemini** (Ruang 1 Penetapan Ilmu, Ruang 2 Deep Research, Ruang 3 Kurikulum & Siklus Utama), melampirkan tautan repositori privat `trimoy/ruang-selesai` dan folder Google Drive `Ruang-Selesai-Media`, serta menandai status aktif siklus perdana **Forex Trading Lv. 1** (6 modul, **23 sub-topik**).
+> *Catatan versi v1.2 (2027-01-01):* Memperbarui v1.1 dengan mengunci arsitektur **3 Ruang Gemini** (Ruang 1 Penetapan Ilmu, Ruang 2 Deep Research, Ruang 3 Kurikulum & Siklus Utama), melampirkan tautan repositori publik `trimoy/ruang-selesai` dan folder Google Drive `Ruang-Selesai-Media`, serta menandai status aktif siklus perdana **Forex Trading Lv. 1** (6 modul, **23 sub-topik**).
 
 ---
 
@@ -55,7 +55,7 @@ Untuk menjaga konteks tetap bersih dan tidak tenggelam dalam obrolan panjang, ke
 | Alat | Status Akun | Fungsi Utama | Yang Tidak Ditaruh di Sini |
 | :--- | :--- | :--- | :--- |
 | **Gemini** | Google Pro | Kurikulum (3 ruang), kurasi bahan/lab luar, soal ujian, evaluasi, draf desain | Arsip permanen satu tempat |
-| **GitHub** | Free (Private Repo: `trimoy/ruang-selesai`) | Sumber kebenaran teks (`.md`, `.canvas`), riwayat versi permanen (`commit`) | File video, audio, desain mentah, PDF besar |
+| **GitHub** | Free (Public Repo: `trimoy/ruang-selesai`) | Sumber kebenaran teks (`.md`, `.canvas`), riwayat versi permanen (`commit`) | File video, audio, desain mentah, PDF besar |
 | **Google Drive** | Google (`Ruang-Selesai-Media`) | Gudang file berat & media (PDF, tangkapan layar grafik, rekaman praktik, ekspor Canva, Google Sheets jurnal) | Catatan teks harian yang sering direvisi |
 | **Notion** | Free *(Terhubung ✓)* | Papan kendali visual di HP (`Ruang Selesai`: database tipis `Indeks Ilmu` + `Papan Tahap 1–7` + `Daftar Parkir Topik`) | Salinan utuh silabus & arsip panjang |
 | **Canva** | Pro *(Terhubung ✓)* | Studio visual (folder `Ruang Selesai`: banner utama, cover unik tiap ilmu, mind map/diagram) & Output Hasil Karya siap rilis | Silabus teks, checklist tugas, arsip kronologis |
