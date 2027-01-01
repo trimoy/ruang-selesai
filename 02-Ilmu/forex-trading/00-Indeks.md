@@ -54,3 +54,5 @@ updatedAt: "2027-01-01"
 - **Folder Media Drive (`forex-trading`):** https://drive.google.com/drive/folders/1uhILjsbKDb_6A0vqQ3MRIjZ-zpjMvyNN
 - **Jurnal Trading Demo (Google Sheets):** https://docs.google.com/spreadsheets/d/12GCmdSVuxmmQMjXYvPCXF5-AVc1cQv-iHkz9kggjesg/edit
 - **Laporan Deep Research Asli (Google Docs):** https://docs.google.com/document/d/1qh4N9Wvz6LcEmSTc-iGCo8bo-aLmTMbSih0p7bggXLA/edit
+- **Kartu Notion (`Indeks Ilmu`):** https://app.notion.com/p/448f878aae1d8157aee6d83c167fb0f0?pvs=204
+- **Cover Kartu Canva (`Forex Trading · Level 1`):** https://www.canva.com/d/upYn1qVC4JZWA8T

@@ -57,9 +57,9 @@ Untuk menjaga konteks tetap bersih dan tidak tenggelam dalam obrolan panjang, ke
 | **Gemini** | Google Pro | Kurikulum (3 ruang), kurasi bahan/lab luar, soal ujian, evaluasi, draf desain | Arsip permanen satu tempat |
 | **GitHub** | Free (Private Repo: `trimoy/ruang-selesai`) | Sumber kebenaran teks (`.md`, `.canvas`), riwayat versi permanen (`commit`) | File video, audio, desain mentah, PDF besar |
 | **Google Drive** | Google (`Ruang-Selesai-Media`) | Gudang file berat & media (PDF, tangkapan layar grafik, rekaman praktik, ekspor Canva, Google Sheets jurnal) | Catatan teks harian yang sering direvisi |
-| **Notion** | Free | Papan kendali visual di HP (indeks tipis status tahap 1–7, Daftar Parkir, tautan ke GitHub/Drive/Canva) | Salinan utuh silabus & arsip panjang |
-| **Canva** | Pro | Studio visual (cover unik tiap ilmu, mind map/diagram) & Output Hasil Karya siap rilis | Silabus teks, checklist tugas, arsip kronologis |
-| **Antigravity** | Aktif (Cloud / Laptop) | Operator repo GitHub, perapi file handoff, pencatat riwayat, pembuat templat Drive/Sheets | Desain visual Canva atau papan Notion tanpa koneksi |
+| **Notion** | Free *(Terhubung ✓)* | Papan kendali visual di HP (`Ruang Selesai`: database tipis `Indeks Ilmu` + `Papan Tahap 1–7` + `Daftar Parkir Topik`) | Salinan utuh silabus & arsip panjang |
+| **Canva** | Pro *(Terhubung ✓)* | Studio visual (folder `Ruang Selesai`: banner utama, cover unik tiap ilmu, mind map/diagram) & Output Hasil Karya siap rilis | Silabus teks, checklist tugas, arsip kronologis |
+| **Antigravity** | Aktif (Cloud / Laptop) | Operator repo GitHub, perapi file handoff, pencatat riwayat, pengelola Drive/Sheets, Notion indeks tipis, & Canva | Mengubah kurikulum sendiri / membocorkan kunci ujian |
 
 **Aturan Teknis Kritis:** Jangan pernah menaruh folder repo Git lokal (`.git/`) di dalam folder sinkronisasi otomatis Google Drive agar tidak bentrok. Pisahkan teks (**GitHub**) dan media berat (**Drive**), lalu hubungkan dengan tautan.
 

@@ -30,6 +30,9 @@ Repositori privat ini adalah **Sumber Kebenaran Teks & Jejak Riwayat** untuk eko
 - **Folder Media Forex Lv. 1:** https://drive.google.com/drive/folders/1uhILjsbKDb_6A0vqQ3MRIjZ-zpjMvyNN
 - **Jurnal Trading Demo (Google Sheets):** https://docs.google.com/spreadsheets/d/12GCmdSVuxmmQMjXYvPCXF5-AVc1cQv-iHkz9kggjesg/edit
 - **Laporan Deep Research Asli (Google Docs):** https://docs.google.com/document/d/1qh4N9Wvz6LcEmSTc-iGCo8bo-aLmTMbSih0p7bggXLA/edit
-- **Notion Free & Canva Pro:** disiapkan manual (belum terhubung via integrasi otomatis; lihat [Dashboard Utama](00-Dashboard/Dashboard-Utama.md))
+- **Notion Dashboard (`Ruang Selesai`):** https://app.notion.com/p/448f878aae1d814ab3d2cb86781d4fe0?pvs=204 *(Database `Indeks Ilmu` + `Papan Tahap 1–7` + `Daftar Parkir Topik`)*
+- **Canva Pro (`Folder Ruang Selesai`):** https://www.canva.com/folder/FAHfWn4xrFo
+  - Banner Utama: https://www.canva.com/d/5qFCpYBxnoIJU-f
+  - Cover Forex Lv. 1: https://www.canva.com/d/upYn1qVC4JZWA8T
 
 > **Aturan Zero-Spoiler:** Kunci jawaban dan rubrik ujian **tidak pernah** disimpan di repositori ini sebelum ujian selesai dikerjakan dan Jeda Sejenak dilalui.

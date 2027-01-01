@@ -49,4 +49,7 @@ Simpan semua rasa penasaran baru di [Daftar-Parkir.md](Daftar-Parkir.md) agar fo
 - **Prompt Ruang 1 (Penetapan Ilmu):** [prompt-ruang-1-penetapan-ilmu.md](../01-Templates/prompt-ruang-1-penetapan-ilmu.md)
 - **Prompt Ruang 2 (Deep Research):** [prompt-ruang-2-deep-research.md](../01-Templates/prompt-ruang-2-deep-research.md)
 - **Drive Utama (`Ruang-Selesai-Media`):** https://drive.google.com/drive/folders/1zz9k2z1xY4anOKw1W8_slp8tYXku2uhB
-- **Notion Free (Skema Kolom Siap Pakai):** `Nama Ilmu` | `Slug` | `Jalur` | `Level` | `Akses` | `Mode` | `Tahap (1-7)` | `Status` | `Batas Cukup` | `Link GitHub` | `Link Drive` | `Link Jurnal/Canva`
+- **Notion Dashboard (`Ruang Selesai`):** https://app.notion.com/p/448f878aae1d814ab3d2cb86781d4fe0?pvs=204 *(Indeks Ilmu DB + Board `Papan Tahap 1–7` + Daftar Parkir DB)*
+- **Canva Folder (`Ruang Selesai`):** https://www.canva.com/folder/FAHfWn4xrFo
+  - Banner Utama Dashboard: https://www.canva.com/d/5qFCpYBxnoIJU-f
+  - Cover Forex Lv. 1: https://www.canva.com/d/upYn1qVC4JZWA8T
